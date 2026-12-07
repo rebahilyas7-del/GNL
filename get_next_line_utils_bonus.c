@@ -95,7 +95,7 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	lens2 = ft_strlen(s2);
 	if (lens2 == SIZE_MAX || lens1 > SIZE_MAX - lens2 - 1)
 		return (NULL);
-	p = malloc(SIZE_MAX + 1);
+	p = malloc(lens1 + lens2 + 1);
 	if (!p)
 		return (0);
 	i = 0;
